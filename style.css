@@ -1,97 +1,129 @@
-* {
+/* Global Styles */
+body {
+    font-family: 'Arial', sans-serif;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
-    background: linear-gradient(135deg, #1e1e1e, #252525);
-  }
-  
-  header {
-    width: 100%;
-    height: 100vh;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 20px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    position: relative;
-  }
-  
-  nav {
-    color: #ffffff;
-    display: flex;
-    justify-content: space-evenly;
-    align-items: center;
-    width: 100%;
-    margin: 20px;
-    z-index: 1;
-  }
-  
-  .background-pic {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-  }
-  
-  h1 {
-    font-size: 5em;
-    font-family: 'Prata', serif;
-    font-weight: 100;
+    background-color: #1c1c1c;
+    color: #fff;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
     margin: 0;
-    color: #F5F3FF;
-    animation: slideIn 1s ease-in-out;
-    z-index: 1;
-  }
-  
-  .header-container {
+}
+
+/* Header */
+header {
+    position: absolute;
+    top: 15%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 100;
+}
+
+header nav ul {
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+header nav a {
+    color: white;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+header nav a:hover {
+    color: #68d391;
+}
+
+header nav .btn {
+    background-color: #38a169;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+header nav .btn:hover {
+    background-color: #2f855a;
+}
+
+/* Hero Section */
+.hero {
+    background-image: url('BackkBotaniq.gif'); /* Replace with your background image */
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    height: 100vh;
     display: flex;
     flex-direction: column;
+    justify-content: center;
     align-items: center;
-    z-index: 1;
-  }
-  
-  .name-pic {
-    margin: 20px auto;
-    padding: 20px auto;
-    width: 60%;
-  }
-  
-  @keyframes fadeIn {
-    0% {
-      opacity: 0;
-      transform: translateY(20px);
-    }
-    100% {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
-  
-  @keyframes slideIn {
-    0% {
-      opacity: 0;
-      transform: translateX(-20px);
-    }
-    100% {
-      opacity: 1;
-      transform: translateX(0);
-    }
-  }
-  
-  @media (max-width: 768px) {
-    .content {
-      flex-direction: column;
-      align-items: center;
-      width: 100%;
-    }
-  
-    header, main, nav {
-      width: 100%;
-      padding: 10px;
-    }
-  }
+}
+
+.hero .hero-logo {
+    width: 300px; /* Large logo */
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+}
+
+.hero .btn {
+    background-color: #38a169;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    color: white;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease;
+}
+
+.hero .btn:hover {
+    background-color: #2f855a;
+}
+
+/* Footer */
+footer {
+    background-color: #2f855a;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+footer p {
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+footer ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+footer a {
+    color: white;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #68d391;
+}
