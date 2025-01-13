@@ -1,30 +1,42 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width">
-  <title>HOME</title>
-  <link href="style.css" rel="stylesheet" type="text/css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Botaniq</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <header>
-    <a href="index.html" class="logo">HOME</a>
-    <nav>
-        <a href="aboutus.html">ABOUT US</a>
-        <a href="menu.html">MENU</a>
-        <a href="reserve.html">RESERVE</a>
-    </nav>
-    <h1>
-      <img src="Group 4.png" class="name-pic" alt="Name of the company">
-    </h1>
-    <div class="header-container">
-    </div>
-  </header>
-  <img src="BackkBotaniq.gif" class="background-pic" alt="Video of Greenhouse">
-  Hello world
-  <script src="script.js"></script>
-</body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#reservations" class="btn">Reservations</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <img src="Group 4.png" alt="Botaniq Logo" class="hero-logo">
+        <p>Experience the finest dining with our exquisite menu and cozy atmosphere.</p>
+        <a href="#menu" class="btn">Explore Our Menu</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Botaniq. All rights reserved.</p>
+        <ul class="social-links">
+            <li><a href="#" target="_blank">Facebook</a></li>
+            <li><a href="#" target="_blank">Instagram</a></li>
+            <li><a href="#" target="_blank">Twitter</a></li>
+        </ul>
+    </footer>
+</body>
 </html>
