@@ -7,6 +7,7 @@
     justify-content: center;
     align-items: center;
     min-height: 100vh;
+    font-size: 25 px
   }
   
   main {
@@ -14,17 +15,17 @@
   }
   
   .reservation-form {
-    max-width: 600px;
+    max-width: 650px;
     margin: auto;
-    padding: 20px;
+    padding: 25px;
     background-color: #013D34;
-    border-radius: 10px;
+    border-radius: 15px;
   }
   
   .form-container {
     display: flex;
     justify-content: space-between;
-    margin-bottom: 20px;
+    margin-bottom: 25px;
   }
   
   .form-group {
@@ -35,29 +36,29 @@
   }
   
   .form-group label {
-    margin-bottom: 5px;
-    font-size: 1rem;
+    margin-bottom: 10px;
+    font-size: 2rem;
   }
   
   .form-group select {
-    padding: 10px;
-    font-size: 1rem;
+    padding: 15px;
+    font-size: 1.3rem;
     width: 80%;
     background-color: #E0E0E0;
     border: none;
-    border-radius: 5px;
+    border-radius: 10px;
     cursor: pointer;
   }
   
   .reserve-button {
     display: inline-block;
-    margin-top: 20px;
-    padding: 15px 40px;
-    font-size: 1.5rem;
+    margin-top: 25px;
+    padding: 20px 45px;
+    font-size: 3rem;
     background-color: #E0E0E0;
     color: #013D34;
     border: none;
-    border-radius: 5px;
+    border-radius: 10px;
     cursor: pointer;
   }
   
@@ -66,10 +67,11 @@
   }
   
   .footer {
-    margin-top: 30px;
+    margin-top: 35px;
     text-align: center;
   }
-  
+ 
+  <!--
   .logo-container {
     display: flex;
     justify-content: center;
@@ -78,7 +80,8 @@
   }
   
   .logo {
-    width: 50px;
+    width: 60px;
     height: auto;
-    margin-bottom: 5px;
+    margin-bottom: 15px;
   }
+  -->
