@@ -9,6 +9,44 @@
     min-height: 100vh;
     font-size: 25 px
   }
+
+  header {
+    position: absolute;
+    top: 15%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 100;
+  }
+
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  header nav ul {
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+    border-radius: 10px;
+  }
+  
+  header nav a {
+    color: white;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+  }
+  
+  header nav a:hover {
+    color: #68d391;
+  }
   
   main {
     text-align: center;
@@ -85,3 +123,32 @@
     margin-bottom: 15px;
   }
   -->
+
+  footer {
+    background-color: #165033;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    margin-bottom: 0rem;
+  }
+  
+  footer p {
+    font-size: 1rem;
+    margin-bottom: 10px;
+  }
+  
+  footer ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  footer a {
+    color: white;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+  }
+  
+  footer a:hover {
+    color: #68d391;
+  }
