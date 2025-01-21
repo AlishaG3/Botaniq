@@ -11,6 +11,17 @@
     font-size: 25px;
   }
 
+  a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
   header {
     position: absolute;
     top: 15%;
@@ -32,7 +43,7 @@ header nav ul {
 
 header nav a {
     position: relative;
-    color: white;
+    color: #FFFFFF;
     font-size: 1rem;
     text-decoration: none;
     transition: color 0.3s ease;
@@ -45,7 +56,7 @@ header nav a::after {
     bottom: -5px;
     width: 100%;
     height: 2px;
-    background: white;
+    background: #FFFFFF;
     transform: scaleX(0);
     transform-origin: right;
     transition: transform 400ms ease-in-out;
@@ -72,12 +83,12 @@ header nav a:hover {
     padding: 16.5px;
     font-size: 1.1rem;
     width: 80%;
-    background-color: #E0E0E0; 
+    background-color: #FFFFFF; 
     border: none;
     border-radius: 15px;
     cursor: pointer;
     text-align: center;
-    color: #013D34;
+    color: #165033;
 }
 
 
@@ -97,14 +108,14 @@ header nav a:hover {
 
 .form-group select:hover, 
 .form-group input[type="date"]:hover {
-    background-color: #dcdcdc;
+    background-color: #FFFFFF;
 }
 
   .reservation-form {
     max-width: 650px;
     margin: auto;
     padding: 20px;
-    background-color: #165033;
+    background-color: #628a68;
     border-radius: 15px;
     margin-bottom: 5rem;
   }
@@ -132,7 +143,7 @@ header nav a:hover {
     padding: 15px;
     font-size: 1.3rem;
     width: 105%;
-    background-color: #E0E0E0;
+    background-color: #FFFFFF;
     border: none;
     border-radius: 15px;
     cursor: pointer;
@@ -143,25 +154,24 @@ header nav a:hover {
     margin-top: 25px;
     padding: 20px 45px;
     font-size: 3rem;
-    background-color: #E0E0E0;
-    color: #013D34;
+    background-color: #FFFFFF;
+    color: #165033;
     border: none;
     border-radius: 10px;
     cursor: pointer;
   }
   
   .reserve-button:hover {
-    background-color: #777777;
+    background-color: #fcfafa;
   }
+
   
-
-
   footer {
-    background-color: #165033;
-    color: white;
-    padding: 20px 0;
+    background-color: #628a68;
+    color: #FFFFFF;
+    padding: 20px 20px;
     text-align: center;
-    margin-bottom: -17rem;
+    margin-bottom: -16.5rem;
   }
   
   footer p {
@@ -172,11 +182,11 @@ header nav a:hover {
   footer ul {
     display: flex;
     justify-content: center;
-    gap: 20px;
+    gap: 25px;
   }
   
   footer a {
-    color: white;
+    color: #FFFFFF;
     font-size: 1rem;
     transition: color 0.3s ease;
   }
@@ -184,3 +194,7 @@ header nav a:hover {
   footer a:hover {
     color: #68d391;
   }
+
+
+
+  
