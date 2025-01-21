@@ -1,11 +1,12 @@
 /* Import Font */
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300&display=swap');
+@import url('https://fonts.googleapis.com/css?family=Italiana');
 
 /* Global Styles */
 body {
   font-family: 'Montserrat', sans-serif;
   color: #ffffff;
-  background-color: #002e1c;
+  background-color: #333C31;
   list-style: none;
 }
 
@@ -74,13 +75,16 @@ header nav a:hover {
 /* Menu */
 .page-header{
   text-align: center;
-  padding-top: 15%;
+  padding-top: 200px;
   padding-bottom: 50px;
+  margin-left: 20%;
+  margin-right: 20%;
 }
 
 h1{
   font-family: 'Italiana';
   font-size: 50px;
+  letter-spacing: 1px;
 }
 
 .section{
@@ -88,7 +92,9 @@ h1{
 }
 
 .section-header{
+  font-family: 'Italiana', serif;
   font-size: 1.5rem;
+  letter-spacing: 1px;
   text-align: center;
 }
 
@@ -114,6 +120,8 @@ h1{
 }
 
 .item-name{
+  font-family: 'Italiana';
+  letter-spacing: 0.5px;
   font-size: 1.2rem;
 }
 
