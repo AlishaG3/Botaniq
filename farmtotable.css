@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300&display=swap');
+
+
+.navheader {
+    position: absolute;
+    top: 15%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 100;
+}
+
+header nav ul {
+    font-weight: bold;
+    font-size: larger;
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+header nav a {
+    position: relative;
+    color: white;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+header nav a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 100%;
+    height: 2px;
+    background: white;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 400ms ease-in-out;
+}
+
+header nav a:hover::after,
+header nav a:focus::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+header nav a:hover {
+    color: #d1d1d1;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #03482D;
+    color: white;
+    scroll-behavior: smooth;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.description h1 {
+    margin-top: 200px;
+    font-family: 'Italiana';
+    font-size: 66px;
+    text-align: center;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.process-header {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.process-header h2 {
+    font-family: 'Italiana', serif;
+    font-size: 2.5rem;
+    color: white;
+    letter-spacing: 1px;
+}
+
+
+.description p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    text-align: justify;
+    color: white;
+    margin-bottom: 80px;
+}
+
+.timeline {
+    margin: 0 auto;
+    max-width: 750px;
+    padding: 25px;
+    display: grid;
+    grid-template-columns: 1fr 3px 1fr;
+    font-family: "Fira Sans", sans-serif;
+    color: #ffffff;
+  }
+  
+.timeline__component {
+    margin: 0 20px 80px 20px;
+}
+
+.timeline__component--bg {
+padding: 1.5em;
+background: rgba(255, 255, 255, 0.2);
+box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+border-radius: 15px;
+}
+
+.timeline__component--bottom {
+margin-bottom: 5;
+}
+
+.timeline__middle {
+position: relative;
+background: #ffffff;
+}
+
+.timeline__point {
+position: absolute;
+top: 0;
+left: 50%;
+transform: translateX(-50%);
+width: 15px;
+height: 15px;
+background: #ffffff;
+border-radius: 50%;
+}
+
+.timeline__point--bottom {
+top: initial;
+bottom: 0;
+}
+
+.timeline__date--right {
+text-align: right;
+}
+
+.timeline__title {
+font-family: 'Italiana';
+margin: 0;
+font-size: 26px;
+font-weight: bold;
+}
+
+.timeline__titlesmall {
+    font-family: 'Italiana';
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    }
+
+.timeline__paragraph {
+font-family: 'Montserrat', sans-serif;
+font-size: 13px;
+line-height: 1.5;
+}
+
+.timelineimage {
+    width: 350px;
+    border-radius: 20px;
+}
+
+footer {
+    background-color: #5f8572;
+    color: white;
+    padding: 20px 20px;
+    text-align: center;
+    margin-top: 40px;
+    clear: both;
+    width: 100%;
+  }
+  
+  footer p {
+    font-size: 1rem;
+    margin-bottom: 10px;
+  }
+  
+  footer ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  footer a {
+    color: white;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+  }
+  
+  footer a:hover {
+    color: #3b654b;
+  }
