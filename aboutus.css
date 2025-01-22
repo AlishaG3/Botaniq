@@ -1,41 +1,24 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Italiana&display=swap');
 
 body {
     font-family: 'Montserrat', sans-serif;
     margin: 0;
     padding: 0;
-    background-color: #1c1c1c;
+    background-color: #002A1E;
     color: #fff;
-    padding-top: 100px;
-}
-
-a {
-    text-decoration: none;
-    color: inherit;
-}
-
-ul {
-    list-style: none;
-    padding: 0;
-    margin: 0;
+    padding-top: 200px;
 }
 
 header {
   position: absolute;
-  top: 50px;
+  top: 70px;
   left: 50%;
   transform: translateX(-50%);
   z-index: 100;
   width: 100%;
   background-color: #003d29;
-  padding: 12px 0;
-}
-
-header nav {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 100px;
+  padding: 20px 0;
 }
 
 header nav ul {
@@ -45,7 +28,8 @@ header nav ul {
   gap: 100px;
   justify-content: center;
   align-items: center;
-  margin: 0;
+  padding: 10px 20px;
+  border-radius: 10px;
 }
 
 header nav a {
@@ -54,6 +38,12 @@ header nav a {
   font-size: 1rem;
   text-decoration: none;
   transition: color 0.3s ease;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
 }
 
 header nav a::after {
@@ -87,13 +77,16 @@ header nav a:hover {
 }
 
 h1 {
-    font-size: 2.5rem;
-    font-weight: bold;
-    margin-bottom: 1rem;
+  font-family: 'Italiana';
+  font-size: 60px;
+  text-align: center;
+  color: white;
+  margin: 5px;
 }
 
+
 .intro-text {
-    font-family: "Times New Roman", Times, serif;
+    font-family: 'Montserrat';
     font-style: italic;
     font-size: 1.2rem;
     margin: 50px;
