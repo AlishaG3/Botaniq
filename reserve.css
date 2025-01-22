@@ -2,7 +2,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300&display=swap');
   
   body {
-    font-family: "Italiana";
+    font-family: "Monteserrat";
     background-color: #f8f9f8;
     background-image: url('https://images6.alphacoders.com/132/1325115.png'); 
     color: #FFFFFF;
@@ -33,8 +33,7 @@ ul {
 }
 
 header nav ul {
-    font-weight: bold;
-    font-family: "Arial", sans-serif";
+    font-family: "Monteserrat";
     font-size: larger;
     display: flex;
     gap: 100px;
