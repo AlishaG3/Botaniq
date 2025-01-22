@@ -1,6 +1,8 @@
 
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300&display=swap');
+  
   body {
-    font-family: 'Arial', sans-serif;
+    font-family: "Italiana";
     background-color: #f8f9f8;
     background-image: url('https://images6.alphacoders.com/132/1325115.png'); 
     color: #FFFFFF;
@@ -32,6 +34,7 @@ ul {
 
 header nav ul {
     font-weight: bold;
+    font-family: "Arial", sans-serif";
     font-size: larger;
     display: flex;
     gap: 100px;
@@ -81,6 +84,7 @@ header nav a:hover {
 .form-group select, 
 .form-group input[type="date"] {
     padding: 16.5px;
+    font-family: "Monteserrat";
     font-size: 1.1rem;
     width: 80%;
     background-color: #FFFFFF; 
@@ -113,6 +117,7 @@ header nav a:hover {
 
   .reservation-form {
     max-width: 650px;
+    font-family: "Italiana"
     margin: auto;
     padding: 20px;
     background-color: #628a68;
@@ -154,6 +159,7 @@ header nav a:hover {
     margin-top: 25px;
     padding: 20px 45px;
     font-size: 3rem;
+    font-family: "Monteserrat";
     background-color: #FFFFFF;
     color: #165033;
     border: none;
