@@ -4,11 +4,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300&display=swap');
   
   body {
-<<<<<<< HEAD
-    font-family: 'Montserrat', sans-serif;
-=======
-    font-family: "Italiana";
->>>>>>> 679798d93db1deb412f85c44c87257ade7129f7c
+    font-family: "Monteserrat";
     background-color: #f8f9f8;
     background-image: url('https://images6.alphacoders.com/132/1325115.png'); 
     color: #FFFFFF;
@@ -26,14 +22,10 @@
     justify-content: center;
     transform: translateX(-50%);
     z-index: 100;
-    width: 100%;
-    background-color: #003d29;
-    padding: 10px 0;
-  }
-  
-  header nav ul {
-    font-weight: bold;
-    font-family: "Arial", sans-serif";
+}
+
+header nav ul {
+    font-family: "Monteserrat";
     font-size: larger;
     display: flex;
     gap: 100px;
