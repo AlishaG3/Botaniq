@@ -1,31 +1,25 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Italiana&display=swap');
-
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300&display=swap');
   
   body {
-    font-family: "Monteserrat";
-    background-color: #f8f9f8;
+    font-family: "Monteserrat", sans-serif;
     background-image: url('https://images6.alphacoders.com/132/1325115.png'); 
     color: #FFFFFF;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-    font-size: 25px;
   }
 
   header {
     position: absolute;
     top: 70px;
     left: 50%;
-    justify-content: center;
     transform: translateX(-50%);
     z-index: 100;
-}
-
-header nav ul {
-    font-family: "Monteserrat";
+    width: 100%;
+    background-color: #003d29;
+    padding: 20px 0;
+  }
+  
+  header nav ul {
+    
     font-size: larger;
     display: flex;
     gap: 100px;
@@ -113,13 +107,20 @@ header nav ul {
 
   .reservation-form {
     max-width: 650px;
-    font-family: "Italiana"
-    margin: auto;
+    font-family: "Italiana"; 
     padding: 20px;
-    background-color: #628a68;
-    border-radius: 15px;
+    margin: auto;
+    position: relative;
+    top: 300px;
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center;
+    background-color: #5f8572;
+    border-radius: 30px;
     margin-bottom: 5rem;
-  }
+}
+
   
   .form-container {
     display: flex;
@@ -169,36 +170,90 @@ header nav ul {
     background-color: #fcfafa;
   }
 
+  /* Footer */
   
-  footer {
-    background-color: #628a68;
-    color: #FFFFFF;
-    padding: 20px 20px;
-    text-align: center;
-    margin-bottom: -16.5rem;
-  }
-  
-  footer p {
-    font-size: 1rem;
-    margin-bottom: 10px;
-  }
-  
-  footer ul {
-    display: flex;
-    justify-content: center;
-    gap: 25px;
-  }
-  
-  footer a {
-    color: #FFFFFF;
-    font-size: 1rem;
-    transition: color 0.3s ease;
-  }
-  
-  footer a:hover {
-    color: #68d391;
-  }
+footer {
+  background-color: #5f8572;
+  color: white;
+  padding: 20px 20px;
+  text-align: center;
+  margin-top: 390px;
+  clear: both;
+  width: 100%;
+}
+
+footer p {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+footer ul {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+footer a {
+  color: white;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #3b654b;
+}
+
+/* Reserve Button Animation */
+.reserve-button {
+  position: relative;
+  overflow: visible; 
+}
+
+.reserve-button::after {
+  content: "Click to confirm your reservation!";
+  position: absolute;
+  top: 110%; 
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(255, 255, 255, 0.9);
+  color: #165033;
+  padding: 8px 12px;
+  font-size: 1rem;
+  border-radius: 5px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none; 
+  transition: opacity 0.3s ease-in-out, top 0.3s ease-in-out;
+}
+
+.reserve-button:hover::after {
+  opacity: 1;
+  top: 105%; 
+}
+
+.reserve-button:active {
+  transform: scale(0.95);
+  transition: transform 0.1s ease;
+}
+
+
+body {
+    opacity: 0;
+    animation: fadeIn 0.8s ease-in forwards;
+}
+
+/*Page Fade In*/
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
 
 
 
-  
+
