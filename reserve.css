@@ -170,7 +170,7 @@
     background-color: #fcfafa;
   }
 
-  /* Footer */
+/* Footer */
   
 footer {
   background-color: #5f8572;
@@ -203,7 +203,7 @@ footer a:hover {
   color: #3b654b;
 }
 
-/* Reserve Button Animation */
+/* Reserve button animation */
 .reserve-button {
   position: relative;
   overflow: visible; 
@@ -236,13 +236,12 @@ footer a:hover {
   transition: transform 0.1s ease;
 }
 
-
 body {
     opacity: 0;
     animation: fadeIn 0.8s ease-in forwards;
 }
 
-/*Page Fade In*/
+/*Page fade in animation*/
 @keyframes fadeIn {
     from {
         opacity: 0;
