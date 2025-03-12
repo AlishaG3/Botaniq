@@ -6,9 +6,65 @@
     <title>Botaniq</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js"></script>
+    <style>
+        #reference {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            z-index: 1000;
+            overflow-y: auto;
+            padding: 20px;
+            box-sizing: border-box;
+            color: white;
+        }
+
+        #reference-content {
+            background-color: #333;
+            padding: 20px;
+            border-radius: 8px;
+            max-width: 800px;
+            margin: 50px auto;
+        }
+
+        #reference-close {
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            font-size: 24px;
+            cursor: pointer;
+            color: white;
+        }
+
+        #reference h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        #reference ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        #reference li {
+            margin-bottom: 10px;
+        }
+
+        #reference a {
+            color: #87CEEB; /* Light blue color for links */
+            text-decoration: none;
+        }
+
+        #reference a:hover {
+            text-decoration: underline;
+        }
+
+    </style>
 </head>
 <body>
-    <!-- Header Section -->
     <header>
         <div class="container">
             <nav>
@@ -20,11 +76,9 @@
                     <li><a href="reserve.html">RESERVE&nbspWITH&nbspUS</a></li>
                 </ul>
             </nav>
-            
         </div>
     </header>
 
-    <!-- Hero Section -->
     <section id="home" class="hero">
         <img src="Group 4.png" alt="Botaniq Logo" class="hero-logo">
         <div class="animated-title">
@@ -36,7 +90,6 @@
         </div>
     </section>
 
-    <!-- Locations Section -->
     <section id="locations" class="locations">
         <div class="locations-content">
             <h2>Where luxury meets health.</h2>
@@ -67,13 +120,25 @@
         </div>
     </section>
 
-    <!-- Footer -->
+    <div id="reference">
+        <div id="reference-content">
+            <span id="reference-close">&times;</span>
+            <h2>References</h2>
+            <ul>
+                <li><a href="https://www.example.com/reference1" target="_blank">Sources Used (PDF)</a></li>
+                <li><a href="https://www.example.com/reference2" target="_blank">Student Copyright Checklist (PDF)</a></li>
+                <li><a href="https://www.example.com/reference2" target="_blank">Work Log (PDF)</a></li>
+                </ul>
+        </div>
+    </div>
+
     <footer>
         <p>&copy; 2025 Botaniq. All rights reserved.</p>
         <ul class="social-links">
             <li><a href="https://www.facebook.com/" target="_blank">Facebook</a></li>
             <li><a href="https://www.instagram.com/" target="_blank">Instagram</a></li>
             <li><a href="https://www.x.com/" target="_blank">X</a></li>
+            <li><a href="#reference-link">References</a></li>
         </ul>
     </footer>
 </body>
