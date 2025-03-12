@@ -3,25 +3,44 @@
   
   body {
     font-family: "Monteserrat", sans-serif;
-    background-image: url('https://images6.alphacoders.com/132/1325115.png'); 
+    background-image: url('https://images.squarespace-cdn.com/content/v1/56a2785c69a91af45e06a188/1563991560854-GKZKR2VF0OOQ0L3XUNNP/Restaurant-Instagram-Design.png'); 
+    background-size: contain;
     color: #FFFFFF;
+    opacity: 0;
+    animation: fadeIn 0.8s ease-in forwards;
+    min-height: 20vh;
+    overflow-x: hidden;
+    margin-bottom: 0px;
+    width: 100%;
+    margin-left: 0px;
   }
+
+  .green-background {
+    position: fixed;  
+    top: -100px;
+    left: 0;
+    width: 100vw;  
+    height: 100vh; 
+    background-color: #165033; 
+    z-index: -999; 
+}
 
   header {
     position: absolute;
-    top: 70px;
+    top: -925px;
     left: 50%;
     transform: translateX(-50%);
     z-index: 100;
-    width: 100%;
+    width: 105%;
     background-color: #003d29;
     padding: 20px 0;
   }
   
   header nav ul {
-    
     font-size: larger;
     display: flex;
+    font-weight: 300;
+    letter-spacing: 0.5px;
     gap: 100px;
     justify-content: center;
     align-items: center;
@@ -107,18 +126,19 @@
 
   .reservation-form {
     max-width: 650px;
+    position: relative;
+    top: 115px;
     font-family: "Italiana"; 
     padding: 20px;
     margin: auto;
-    position: relative;
-    top: 300px;
     display: flex; 
     flex-direction: column; 
     justify-content: center;
     align-items: center;
     background-color: #5f8572;
     border-radius: 30px;
-    margin-bottom: 5rem;
+    margin-bottom: 20rem;
+    margin-top: 1000px;
 }
 
   
@@ -173,18 +193,22 @@
 /* Footer */
   
 footer {
+  
   background-color: #5f8572;
   color: white;
   padding: 20px 20px;
   text-align: center;
-  margin-top: 390px;
-  clear: both;
+  position: relative;
+  bottom: 10;
   width: 100%;
 }
+
 
 footer p {
   font-size: 1rem;
   margin-bottom: 10px;
+  justify-content: center;
+  align-items: center;
 }
 
 footer ul {
@@ -197,6 +221,8 @@ footer a {
   color: white;
   font-size: 1rem;
   transition: color 0.3s ease;
+  justify-content: center;
+  align-items: center;
 }
 
 footer a:hover {
@@ -212,7 +238,7 @@ footer a:hover {
 .reserve-button::after {
   content: "Click to confirm your reservation!";
   position: absolute;
-  top: 110%; 
+  top: 150%; 
   left: 50%;
   transform: translateX(-50%);
   background: rgba(255, 255, 255, 0.9);
@@ -236,10 +262,6 @@ footer a:hover {
   transition: transform 0.1s ease;
 }
 
-body {
-    opacity: 0;
-    animation: fadeIn 0.8s ease-in forwards;
-}
 
 /*Page fade in animation*/
 @keyframes fadeIn {
