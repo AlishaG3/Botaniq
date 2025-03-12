@@ -5,7 +5,7 @@ body {
     font-family: 'Montserrat', sans-serif;
     margin: 0;
     padding: 0;
-    background-color: #002A1E;
+    background-color: #03482D;
     color: #fff;
     padding-top: 200px;
 }
@@ -78,7 +78,7 @@ header nav a:hover {
 
 h1 {
   font-family: 'Italiana';
-  font-size: 60px;
+  font-size: 65px;
   text-align: center;
   color: white;
   margin: 5px;
@@ -106,21 +106,27 @@ hr {
 }
 
 .section {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    background-color: #003d29;
-    border-radius: 12px;
-    overflow: hidden;
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
-    transform: scale(0.9);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #337159;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+  opacity: 0;
+  transform: translateX(-100%);
+  transition: opacity 3.5s ease, transform 4.5s ease;
+}
+
+.section.active {
+  opacity: 1;
+  transform: translateX(0);
 }
 
 .section:hover {
     transform: scale(1.02);
     box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
-    background-color: #004d33;
+    background-color: #255f49;
 }
 
 .section-image {
@@ -175,3 +181,4 @@ footer a {
 footer a:hover {
   color: #3b654b;
 }
+
