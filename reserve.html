@@ -83,7 +83,15 @@
             </div>
 
             <button type="submit" class="reserve-button">Reserve Now</button>
+            <div id="reservation-popup" class="popup hidden">
+                <div class="popup-content">
+                    <h2>Reservation Confirmed!</h2>
+                    <p>Your reservation has been successfully booked.</p>
+                    <button onclick="closePopup()">OK</button>
+                </div>
+            </div>
         </section>
+        <script src="reserve.js"></script>
         <footer>
             <p>&copy; 2025 Botaniq. All rights reserved.</p>
             <ul class="social-links">
