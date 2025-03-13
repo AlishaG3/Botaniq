@@ -2,7 +2,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Italiana&display=swap');
   
   body {
-    font-family: "Monteserrat", sans-serif;
+    font-family: 'Montserrat', sans-serif;
     background-image: url('https://images.squarespace-cdn.com/content/v1/56a2785c69a91af45e06a188/1563991560854-GKZKR2VF0OOQ0L3XUNNP/Restaurant-Instagram-Design.png'); 
     background-size: contain;
     color: #FFFFFF;
@@ -61,8 +61,8 @@
   
   header nav ul {
     font-size: larger;
+    font-weight: bold;
     display: flex;
-    font-weight: 300;
     letter-spacing: 0.5px;
     gap: 100px;
     justify-content: center;
@@ -117,17 +117,21 @@
 .form-group select, 
 .form-group input[type="date"] {
     padding: 16.5px;
-    font-family: "Monteserrat";
-    font-size: 1.1rem;
+    font-family: 'Italiana'; 
+    font-size: 1.3rem;
+    font-weight: bold;
     width: 80%;
     background-color: #FFFFFF; 
     border: none;
-    border-radius: 15px;
+    border-radius: 20px;
     cursor: pointer;
     text-align: center;
     color: #165033;
 }
 
+select option {
+  font-weight: bold;
+}
 
 .form-group input[type="date"] {
     -webkit-appearance: none; 
@@ -135,7 +139,6 @@
     appearance: none;
     text-align: left; 
 }
-
 
 .form-group input[type="date"]::-webkit-calendar-picker-indicator {
     opacity: 1; 
@@ -146,6 +149,7 @@
 .form-group select:hover, 
 .form-group input[type="date"]:hover {
     background-color: #FFFFFF;
+    font-weight: bold;
 }
 
   .reservation-form {
@@ -163,7 +167,7 @@
     border-radius: 30px;
     margin-bottom: 20rem;
     margin-top: 1000px;
-    font-family: 'Italiana', serif;
+    font-weight: bold;
 }
 
 .plant-icon {
@@ -295,27 +299,6 @@
     cursor: pointer;
   }
   
-  .reserve-button {
-    font-weight: bold;
-    display: inline-block;
-    margin-top: 25px;
-    padding: 20px 45px;
-    font-size: 3rem;
-    font-family: "Monteserrat";
-    background-color: #FFFFFF;
-    color: #165033;
-    border: none;
-    border-radius: 10px;
-    cursor: pointer;
-    font-family: 'Italiana';
-  }
-  
-  .reserve-button:hover {
-    background-color: #fcfafa;
-  }
-
-/* Footer */
-  
 footer {
   
   background-color: #5f8572;
@@ -327,12 +310,19 @@ footer {
   width: 100%;
 }
 
+footer {
+  background-color: #5f8572;
+  color: white;
+  padding: 20px 20px;
+  text-align: center;
+  margin-top: 40px;
+  clear: both;
+  width: 100%;
+}
 
 footer p {
   font-size: 1rem;
   margin-bottom: 10px;
-  justify-content: center;
-  align-items: center;
 }
 
 footer ul {
@@ -345,18 +335,29 @@ footer a {
   color: white;
   font-size: 1rem;
   transition: color 0.3s ease;
-  justify-content: center;
-  align-items: center;
 }
 
 footer a:hover {
   color: #3b654b;
 }
 
-/* Reserve button animation */
 .reserve-button {
   position: relative;
   overflow: visible; 
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-weight: bold;
+  display: inline-block;
+  margin-top: 25px;
+  padding: 20px 45px;
+  font-size: 3rem;
+  font-family: "Monteserrat";
+  background-color: rgba(0, 53, 20, 0.9);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-family: 'Italiana';
 }
 
 .reserve-button::after {
@@ -365,8 +366,8 @@ footer a:hover {
   top: 150%; 
   left: 50%;
   transform: translateX(-50%);
-  background: rgba(255, 255, 255, 0.9);
-  color: #165033;
+  background: rgba(0, 83, 30, 0.9);
+  color: #ffffff;
   padding: 8px 12px;
   font-size: 1rem;
   border-radius: 5px;
@@ -374,6 +375,15 @@ footer a:hover {
   opacity: 0;
   pointer-events: none; 
   transition: opacity 0.3s ease-in-out, top 0.3s ease-in-out;
+}
+
+.reserve-button:hover {
+  color: white;
+  background-color: #3b654b;
+}
+
+.reserve-button:active {
+  background-color: rgba(0, 83, 30, 0.9);
 }
 
 .plant-icon {
